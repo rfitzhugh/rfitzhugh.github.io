@@ -1,13 +1,11 @@
 ---
-title: "Reorgs Happen - Keep Building"
+title: "Reorgs Happen, Keep Building"
 date: 2026-07-07
 slug: "reorgs-happen"
 categories:
   - "Mentorship"
   - "Engineering Leadership"
 ---
-
-# Reorgs Happen - Keep Building
 
 In five and a half years at Atlassian, I reported to roughly ten different heads of engineering. Not managers, though I did change managers about five times...but 10 heads of engineering, sometimes skip or other times several levels up, the kind of change that cascades a new strategy, a new set of priorities, and often a new team structure down through everyone beneath it. Reorgs weren't an _occasional_ disruption but instead were the operating environment.
 

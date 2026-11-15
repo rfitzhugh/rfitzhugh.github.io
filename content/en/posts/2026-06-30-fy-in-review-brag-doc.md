@@ -1,12 +1,10 @@
 ---
-title: "Guide to Keeping a Brag Doc"
+title: "Keeping a Brag Doc"
 date: 2026-06-30
-slug: "guide-to-brag-doc"
+slug: "keeping-a-brag-doc"
 categories:
   - "Mentorship"
 ---
-
-# Guide to Keeping a Brag Doc
 
 Julia Evans wrote the [canonical post on brag documents](https://jvns.ca/blog/brag-documents/) back in 2019, and if you haven't read it, go read it. This blog post builds on those core ideas and provides a more prescriptive version, with a specific structure, a specific cadence, and specific rules for turning a running list of things you did into something that actually moves a performance review, a promotion packet, or a resume.
 
