@@ -1,8 +1,8 @@
 ---
-title: "What a couple dozen engineers told me about trusting agent-written code"
-date: 2026-11-29
+title: "Trusting Agent-Written Changes"
+date: 2026-11-30
 draft: true
-slug: "trusting-agent-written-code"
+slug: "trusting-agent-written-changes"
 categories:
   - "Engineering Leadership"
   - "Technical Craft"
